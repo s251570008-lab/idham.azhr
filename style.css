@@ -1,0 +1,172 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+
+nav {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+
+#home {
+    background-color: #ffffff;
+}
+
+#biodata {
+    background-color: #f9f9f9;
+}
+
+#experience {
+    background-color: #eef2f3;
+}
+
+#education {
+    background-color: #ffffff;
+}
+
+#family {
+    background-color: #f9f9f9;
+}
+
+#gallery {
+    background-color: #eef2f3;
+}
+
+#hobbies {
+    background-color: #ffffff;
+}
+
+#contact {
+    background-color: #f9f9f9;
+}
+
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 20px;
+    border: 4px solid #ddd;
+}
+
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+h3 {
+    color: #444;
+    margin-top: 20px;
+}
+
+
+p {
+    max-width: 700px;
+    margin: 10px auto;
+    font-size: 17px;
+}
+
+
+table {
+    width: 60%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+table td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: left;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+
+#gallery img,
+#family img {
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#gallery img:hover {
+    transform: scale(1.05);
+}
+
+
+button {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    margin-top: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #555;
+}
+ 
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
